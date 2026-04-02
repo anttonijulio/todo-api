@@ -1,0 +1,47 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build output
+/bin/
+/build/
+/dist/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency directories (kalau pakai vendoring)
+vendor/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env files (sensitif)
+.env
+.env.*
+
+# Temp folder
+/tmp/
+
+# Coverage
+coverage.out
+*.coverprofile
+
+# Docker (opsional)
+docker-compose.override.yml
